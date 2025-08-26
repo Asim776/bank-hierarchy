@@ -1,0 +1,8 @@
+import AccountForm from "./components/AccountForm";
+
+function App() {
+  return <AccountForm />;
+}
+
+export default App;
+
